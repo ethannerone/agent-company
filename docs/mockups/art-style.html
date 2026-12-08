@@ -1,0 +1,61 @@
+<h2>Which art style?</h2>
+<p class="subtitle">Same Research room in three styles. Layout A stays either way.</p>
+
+<style>
+  .stage{height:190px;border-radius:8px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  /* flat */
+  .flat{background:#1b1f27}
+  .flat .r{width:230px;height:140px;background:#232936;border:2px solid #3b82f6;border-radius:8px;padding:10px;color:#fff;font:600 12px system-ui;position:relative}
+  .flat .d{display:inline-block;width:34px;height:24px;background:#4a5366;border-radius:4px;margin:6px 6px 0 0;position:relative}
+  .flat .d i{position:absolute;top:-5px;right:-5px;width:10px;height:10px;border-radius:50%;background:#3ddc84;box-shadow:0 0 6px #3ddc84}
+  .flat .d i.x{background:#6b7280;box-shadow:none}
+  .flat small{display:block;color:#9aa3b5;font-weight:400;margin-top:8px}
+  /* pixel */
+  .pix{background:#2b2b3a;image-rendering:pixelated}
+  .pix .r{width:240px;height:150px;position:relative;background:
+     repeating-linear-gradient(0deg,#c8a878 0 12px,#b8986a 12px 13px),
+     #c8a878;border:6px solid #5a3e2b;box-shadow:inset 0 0 0 3px #3a281c;font:bold 10px monospace;color:#2b1a0e}
+  .pix .lbl{position:absolute;top:-2px;left:8px;background:#3a281c;color:#ffe9a8;padding:2px 6px}
+  .pix .desk{position:absolute;width:36px;height:18px;background:#7a5230;border:3px solid #3a281c}
+  .pix .pc{position:absolute;width:14px;height:10px;background:#1e90ff;border:2px solid #111;top:-12px;left:8px}
+  .pix .guy{position:absolute;width:12px;height:16px;background:#e06c4c;border:2px solid #111;top:20px;left:10px}
+  .pix .guy:before{content:"";position:absolute;width:10px;height:8px;background:#f3c9a0;border:2px solid #111;top:-12px;left:-1px}
+  .pix .bub{position:absolute;background:#fff;border:2px solid #111;padding:1px 3px;font-size:9px;color:#111}
+  .pix .plant{position:absolute;width:12px;height:18px;background:#3c9a3c;border:2px solid #1d4d1d;right:10px;bottom:10px}
+  /* iso */
+  .iso{background:linear-gradient(#202634,#141820)}
+  .iso .wrap{transform:rotateX(55deg) rotateZ(-45deg);transform-style:preserve-3d}
+  .iso .floor{width:170px;height:170px;background:#2d3546;border:2px solid #3b82f6;position:relative;box-shadow:-14px 14px 0 #10141c}
+  .iso .blk{position:absolute;width:38px;height:24px;background:#5b6b8a;box-shadow:-6px 6px 0 #3a4560}
+  .iso .blk i{position:absolute;width:10px;height:10px;border-radius:50%;background:#3ddc84;top:6px;left:14px;box-shadow:0 0 8px #3ddc84}
+  .iso .lbl{position:absolute;bottom:14px;left:14px;color:#fff;font:600 12px system-ui}
+</style>
+
+<div class="cards">
+  <div class="card" data-choice="flat" onclick="toggleSelect(this)">
+    <div class="card-image"><div class="stage flat"><div class="r">🔬 Research
+      <div><span class="d"><i></i></span><span class="d"><i></i></span><span class="d"><i class="x"></i></span><span class="d"><i></i></span></div>
+      <small>4 agents · 3 working · report 9:00</small></div></div></div>
+    <div class="card-body"><h3>A · Clean flat dashboard</h3><p>Modern, readable, fastest to build. Feels like a control panel.</p></div>
+  </div>
+
+  <div class="card" data-choice="pixel" onclick="toggleSelect(this)">
+    <div class="card-image"><div class="stage pix"><div class="r"><span class="lbl">RESEARCH</span>
+      <div class="desk" style="left:20px;top:50px"><div class="pc"></div><div class="guy"></div></div>
+      <div class="desk" style="left:95px;top:50px"><div class="pc"></div><div class="guy" style="background:#4c7ae0"></div></div>
+      <div class="desk" style="left:170px;top:50px"><div class="pc" style="background:#333"></div></div>
+      <div class="bub" style="left:18px;top:24px">scraping…</div>
+      <div class="bub" style="left:96px;top:24px">⚠ escalate</div>
+      <div class="plant"></div></div></div></div>
+    <div class="card-body"><h3>B · Pixel-art sim</h3><p>Little characters at desks with speech bubbles. Fun, game-like, more art work. Characters can walk to the CEO when escalating.</p></div>
+  </div>
+
+  <div class="card" data-choice="iso" onclick="toggleSelect(this)">
+    <div class="card-image"><div class="stage iso"><div class="wrap"><div class="floor">
+      <div class="blk" style="left:20px;top:20px"><i></i></div>
+      <div class="blk" style="left:90px;top:20px"><i></i></div>
+      <div class="blk" style="left:20px;top:80px"><i style="background:#6b7280;box-shadow:none"></i></div>
+      <span class="lbl">Research</span></div></div></div></div>
+    <div class="card-body"><h3>C · Isometric 3D-ish</h3><p>Angled view with depth, like a sim game board. Looks impressive, hardest to keep readable as text and status pile up.</p></div>
+  </div>
+</div>

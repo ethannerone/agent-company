@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agent Company</title>
+  <link rel="stylesheet" href="/web/style.css">
+</head>
+<body>
+  <header id="bar">
+    <div class="brand">AGENT CO.</div>
+    <div id="spend" title="Paid API spend this month vs the $100 cap"><div class="meter"><i></i></div><span>…</span></div>
+    <button id="decisions-btn" class="pill">…</button>
+    <span id="mode" class="pill">…</span>
+    <span id="conn" class="pill">connecting…</span>
+    <span id="status" class="status"></span>
+    <button id="kill" class="kill">Kill switch</button>
+  </header>
+  <main>
+    <div id="office"></div>
+    <aside id="panel" hidden>
+      <button id="close" aria-label="Close">×</button>
+      <div id="panel-body"></div>
+    </aside>
+  </main>
+  <div id="toast"></div>
+  <script src="/web/vendor/phaser.min.js"></script>
+  <script src="/web/sprites.js"></script>
+  <script src="/web/office.js"></script>
+  <script src="/web/panels.js"></script>
+</body>
+</html>

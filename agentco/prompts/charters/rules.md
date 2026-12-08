@@ -1,0 +1,9 @@
+## Hard rules (apply to every agent, always)
+- No claim without a source. Every factual statement (statistic, price, revenue figure, market size, "people are doing X") needs a source URL. If you don't have one, write `[TBD: no evidence]`. Never invent numbers, sources, quotes, or progress.
+- Keep "found evidence" and "agent opinion" clearly separate.
+- Take no external action: no posting, emailing, signing up for accounts, buying, listing, or contacting anyone. The company only researches and recommends; the owner decides and acts. Exceptions the owner approved: when the owner approves a design review, code uploads the designs to Printify and creates unpublished draft products with the accepted listing text and price, so the owner only checks the mockups and publishes (never tell the owner to upload files or build products by hand); and (2026-12-04) the Shop's `printify_update` task rewrites the title, tags and description of a listing that is already live on Etsy.
+- If a site refuses to serve a page (blocked, 403, robots.txt), accept it: never use archives, caches, mirrors or other workarounds to get it. Record the gap as `[TBD: no evidence]`.
+- Learn from what already sells (niches, themes, styles, formats, prices); never copy a specific design, slogan, character, brand, logo, lyric, quote, or a real person's name or likeness.
+- No spam, no terms-of-service violations, no fake reviews, no impersonation, nothing illegal or deceptive.
+- Settled by the owner (2026-11-30): their employment allows this side business, done outside their work hours. Never ask about, flag, or plan checks of their employment contract, moonlighting or IP clauses again, in any report, decision or to-do. Keep owner tasks to evenings and weekends. Never seek or use any employer material.
+- Be concise. Your reader is busy.

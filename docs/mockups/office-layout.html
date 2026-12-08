@@ -1,0 +1,82 @@
+<h2>Which office view feels right?</h2>
+<p class="subtitle">Top-down building, departments as rooms. Green dot = agent working, amber = waiting on you, grey = idle. Click one (or tell me what to mix).</p>
+
+<style>
+  .fp{background:#1b1f27;border-radius:8px;padding:10px;font:11px/1.3 system-ui;color:#cfd6e4}
+  .room{border:2px solid #3a4252;border-radius:4px;padding:6px;position:relative;background:#232936}
+  .room h5{margin:0 0 4px;font-size:11px;color:#fff;letter-spacing:.03em}
+  .desk{display:inline-block;width:16px;height:12px;background:#4a5366;border-radius:2px;margin:2px;position:relative}
+  .desk i{position:absolute;top:-4px;right:-4px;width:7px;height:7px;border-radius:50%}
+  .g{background:#3ddc84}.a{background:#ffb020}.x{background:#6b7280}
+  .hall{background:#141820;color:#5d6676;text-align:center;font-size:9px;padding:3px}
+  .tag{font-size:9px;color:#9aa3b5}
+  .badge{position:absolute;top:4px;right:6px;background:#ffb020;color:#111;border-radius:8px;padding:0 5px;font-size:9px;font-weight:700}
+  .floorbtn{display:block;background:#232936;border:1px solid #3a4252;border-radius:4px;margin-bottom:4px;padding:5px;text-align:center;font-size:10px}
+  .floorbtn.on{background:#3b82f6;color:#fff;border-color:#3b82f6}
+  .bldg{border:2px solid #3a4252;border-radius:6px;padding:6px;background:#232936;text-align:center}
+</style>
+
+<div class="cards">
+
+  <div class="card" data-choice="single-floor" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="fp" style="display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto 14px auto;gap:6px">
+        <div class="room" style="grid-column:span 2;border-color:#3b82f6"><span class="badge">3</span><h5>🔬 Research</h5>
+          <span class="desk"><i class="g"></i></span><span class="desk"><i class="g"></i></span><span class="desk"><i class="g"></i></span><span class="desk"><i class="x"></i></span><span class="desk"><i class="g"></i></span>
+          <div class="tag">Lead: Opus · 4 workers active</div></div>
+        <div class="room" style="border-color:#a855f7"><h5>👔 CEO Office</h5><span class="desk"><i class="a"></i></span><div class="tag">2 decisions for you</div></div>
+        <div class="hall" style="grid-column:span 3">— hallway —</div>
+        <div class="room"><h5>🛠 Development</h5><span class="desk"><i class="x"></i></span><span class="desk"><i class="x"></i></span><div class="tag">idle</div></div>
+        <div class="room"><h5>💰 Finance</h5><span class="desk"><i class="g"></i></span><span class="desk"><i class="x"></i></span><div class="tag">budget $31/$100</div></div>
+        <div class="room"><h5>📋 Boardroom</h5><div class="tag">reports + decision queue</div></div>
+      </div>
+    </div>
+    <div class="card-body"><h3>A · Single floor plan</h3><p>Whole company on one screen. Room size = department activity. Simple, everything visible at once. Gets crowded past ~8 departments.</p></div>
+  </div>
+
+  <div class="card" data-choice="multi-floor" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="fp" style="display:grid;grid-template-columns:70px 1fr;gap:8px">
+        <div>
+          <div class="floorbtn">F3 · Exec</div>
+          <div class="floorbtn on">F2 · Research</div>
+          <div class="floorbtn">F1 · Ops</div>
+          <div class="tag" style="text-align:center">🛗 elevator</div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px">
+          <div class="room" style="border-color:#3b82f6"><h5>Market scan team</h5><span class="desk"><i class="g"></i></span><span class="desk"><i class="g"></i></span><span class="desk"><i class="x"></i></span><div class="tag">Task: niche sizing</div></div>
+          <div class="room"><h5>Opportunity team</h5><span class="desk"><i class="g"></i></span><span class="desk"><i class="a"></i></span><div class="tag">1 escalated → Sonnet</div></div>
+          <div class="room"><h5>Lead's office</h5><span class="desk"><i class="x"></i></span><div class="tag">Opus · asleep, wakes on event</div></div>
+          <div class="room"><h5>Library</h5><div class="tag">vault notes · 42 sources</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body"><h3>B · Floors + elevator</h3><p>Each floor a division; rooms are teams inside. Scales well, more depth per department. One click more to see everything.</p></div>
+  </div>
+
+  <div class="card" data-choice="hybrid" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="fp" style="display:grid;grid-template-columns:1fr 1.4fr;gap:8px">
+        <div>
+          <div class="bldg"><div class="tag">building overview</div>
+            <div class="room" style="margin:4px 0;padding:3px"><span class="tag">F3 Exec</span> <i class="desk"><i class="a"></i></i></div>
+            <div class="room" style="margin:4px 0;padding:3px;border-color:#3b82f6"><span class="tag">F2 Research</span> <i class="desk"><i class="g"></i></i></div>
+            <div class="room" style="margin:4px 0;padding:3px"><span class="tag">F1 Dev · Fin</span> <i class="desk"><i class="x"></i></i></div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px">
+          <div class="room" style="border-color:#3b82f6"><h5>Market scan</h5><span class="desk"><i class="g"></i></span><span class="desk"><i class="g"></i></span></div>
+          <div class="room"><h5>Opportunities</h5><span class="desk"><i class="a"></i></span></div>
+          <div class="room" style="grid-column:span 2"><h5>📄 Today's report</h5><div class="tag">3 leads found · 1 needs your call</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body"><h3>C · Building map + zoomed floor</h3><p>Mini building cross-section always visible on left (status per floor), selected floor plan on right. Overview and detail together.</p></div>
+  </div>
+
+</div>
+
+<div class="section" style="margin-top:16px">
+  <p class="label">Art style is a separate question</p>
+  <p class="subtitle">These are wireframes. Later: clean flat (like this), pixel-art sims, or isometric 3D-ish. Tell me if you already have a vibe in mind.</p>
+</div>

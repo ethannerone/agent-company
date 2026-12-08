@@ -1,0 +1,31 @@
+{
+  "_note": "Offline TEST DATA for build mode. These pages are invented and say so. Never treat them as research.",
+  "search": [
+    {"title": "FIXTURE: Print-on-demand shop economics", "url": "https://fixtures.agentco.test/pod-economics",
+     "snippet": "Test page: example margins and fees for a print-on-demand mug shop."},
+    {"title": "FIXTURE: Selling digital planners", "url": "https://fixtures.agentco.test/digital-planners",
+     "snippet": "Test page: example costs and time for selling printable planners."},
+    {"title": "FIXTURE: Weekend bike repair side business", "url": "https://fixtures.agentco.test/bike-repair",
+     "snippet": "Test page: example startup costs for a mobile bike repair service."},
+    {"title": "FIXTURE: Passive income guru course", "url": "https://fixtures.agentco.test/guru-course",
+     "snippet": "Test page: a seller of a course making unsupported income claims."}
+  ],
+  "pages": {
+    "https://fixtures.agentco.test/pod-economics": {
+      "title": "FIXTURE: Print-on-demand shop economics",
+      "text": "FIXTURE PAGE - invented test data, not real research. A print-on-demand mug costs the seller $7.50 to produce and ship through the example supplier. The example marketplace charges a $0.20 listing fee and a 6.5% transaction fee. In this example the shop owner prices mugs at $18. The owner reports spending about 4 hours a week on new designs and customer messages. Sales in the first two months were 14 mugs."
+    },
+    "https://fixtures.agentco.test/digital-planners": {
+      "title": "FIXTURE: Selling digital planners",
+      "text": "FIXTURE PAGE - invented test data, not real research. A seller of printable digital planners says creating the first planner took about 20 hours. Each planner sells for $9 with no shipping cost. The example marketplace takes a $0.20 listing fee and a 6.5% transaction fee. The seller reports 3 hours a week of upkeep and 30 sales in the third month."
+    },
+    "https://fixtures.agentco.test/bike-repair": {
+      "title": "FIXTURE: Weekend bike repair side business",
+      "text": "FIXTURE PAGE - invented test data, not real research. Starting a mobile bike repair service required about $600 of tools and a repair stand. The example mechanic charges $45 for a basic tune-up and works Saturdays only, about 6 hours. Local permits were needed in the example city."
+    },
+    "https://fixtures.agentco.test/guru-course": {
+      "title": "FIXTURE: Passive income guru course",
+      "text": "FIXTURE PAGE - invented test data, not real research. Make $10,000 a month on autopilot! My students earn six figures with no work. Buy my $997 course today. No evidence or student data is provided on this page."
+    }
+  }
+}
